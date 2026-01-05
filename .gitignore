@@ -1,0 +1,7 @@
+target/
+dbt_packages/
+logs/
+
+# Credentials and sensitive files
+*.json
+profiles.yml

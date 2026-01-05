@@ -1,0 +1,35 @@
+version: 2
+
+models:
+  - name: fct_table_cf
+    description: Fact table for Table CF
+    columns:
+      - name: tab_cf_id
+        tests:
+          - not_null
+
+  - name: dm_financements_prm
+    description: Datamart for Financements PRM
+    
+  - name: dm_sales__pipe_adv
+    description: Datamart for Sales Pipe ADV
+    columns:
+      - name: calendar_date
+        tests:
+          - not_null
+  
+  - name: fct_appels_cf
+    description: Fact table for Appels CF
+    columns:
+      - name: tab_cf_id
+        tests:
+          - not_null
+
+  - name: fct_opp_traitees_ac
+    description: Fact table for Opps Traitees AC
+
+  - name: dm_kpi_ac
+    description: Datamart for KPI AC
+
+  - name: dm_opportunity_perf_co
+    description: Datamart for Opportunity Perf Co

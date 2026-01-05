@@ -1,0 +1,63 @@
+version: 2
+
+sources:
+  - name: data_edg
+    database: 'data-edg'
+    schema: 'DataEDG_US'
+    tables:
+      - name: silver_table_cf
+      - name: fact_appels_cf
+      - name: silver_sf_task
+      - name: v_opportunity_perfco
+      - name: silver_sf_paymentlink
+      - name: GS_dimensionnement_cf
+      - name: silver_twilio_workers
+      - name: silver_sf_user
+      - name: ss_smartsheet_raw
+      - name: sf_user_raw
+      - name: gs_dimensionnement_equipe_support_raw
+      - name: gs_dim_utm_medium_source
+      - name: silver_sf_opportunity
+      - name: sf_curriculum_raw
+      - name: sf_substatushistory_raw
+      - name: gs_dimensionnement_status_sf_raw
+      - name: silver_jira_issues
+      - name: silver_twilio_reservation
+      - name: ds_twilio_worker_raw
+      - name: silver_twilio_ttask
+      - name: silver_sf_account
+
+  - name: ssms_sales
+    database: 'studi-data-lake-dev-453711'
+    schema: '2_Silver_PROD_SSMS_Sales'
+    tables:
+      - name: dbo_ProjectProduct
+      - name: dbo_ProductCollection
+      - name: dbo_Product
+      - name: dbo_Project
+      - name: dbo_Contract
+      - name: dbo_ContractCategory
+      - name: dbo_Funding
+      - name: dbo_BillingType
+      - name: dbo_BillingMode
+      - name: dbo_Actor
+      - name: dbo_PublicFunding
+      - name: dbo_PublicInstitute
+
+  - name: suivi_assiduite_cockpit
+    database: 'suivi-assiduite'
+    schema: 'Cockpit'
+    tables:
+      - name: GS_Resiliations_Retractations_STUDI
+
+  - name: suivi_assiduite_cc
+    database: 'suivi-assiduite'
+    schema: 'CC'
+    tables:
+      - name: fusion_compta_automatique_ARCH_PBI
+
+  - name: ssms_automate
+    database: 'studi-data-lake-dev-453711'
+    schema: '2_Silver_UAT_Automate'
+    tables:
+      - name: API_Automate_Export
